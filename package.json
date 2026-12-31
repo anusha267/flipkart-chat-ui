@@ -39,5 +39,22 @@
     "last 2 versions",
     "not dead",
     "not ie 11"
-  ]
+  ],
+  "overrides": {
+    "htmlparser2@6.1.0": {
+      "domutils": "4.1.0"
+    },
+    "renderkid@3.0.0": {
+      "css-select": {
+        ".": "7.0.0",
+        "domutils": "4.1.0"
+      }
+    },
+    "svgo@2.8.0": {
+      "css-select": {
+        ".": "7.0.0",
+        "domutils": "4.1.0"
+      }
+    }
+  }
 }
